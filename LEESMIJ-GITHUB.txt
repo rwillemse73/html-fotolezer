@@ -1,0 +1,32 @@
+REISBLIK VIEWER – GITHUB BOUWPAKKET 0.1
+
+Doel
+Dit project kan door GitHub Actions automatisch worden omgezet in een Android APK. Android Studio is daarvoor niet nodig op je eigen laptop.
+
+UPLOADEN NAAR GITHUB
+1. Open https://github.com en log in.
+2. Maak een nieuwe repository (bijvoorbeeld Reisblik-Viewer-Proef).
+3. Kies bij voorkeur Private. De broncode bevat geen persoonlijke foto's, maar privé is een veilige standaard.
+4. Maak de repository aan.
+5. Pak dit ZIP-bestand uit op je laptop.
+6. Upload ALLE bestanden en mappen uit de uitgepakte map naar de hoofdmap van de nieuwe repository. Zorg dat ook de verborgen map .github en daarin workflows/android-apk.yml wordt meegenomen.
+7. Commit de bestanden naar de branch main.
+
+APK OPHALEN
+1. Open de repository op GitHub.
+2. Ga naar Actions.
+3. Kies links 'Bouw Reisblik Viewer APK'.
+4. Open de nieuwste geslaagde run (groen vinkje).
+5. Onderaan staat Artifacts. Download 'Reisblik-Viewer-Android-0.1-proef'.
+6. Pak het gedownloade ZIP-bestand uit. Daarin staat app-debug.apk.
+7. Zet de APK op je Android-telefoon/tablet en open hem. Android kan vragen om toestemming om apps uit deze bron te installeren.
+
+Als Actions niet vanzelf start
+Ga naar Actions, kies 'Bouw Reisblik Viewer APK' en klik op 'Run workflow'.
+
+BELANGRIJK
+- De APK is een testversie, geen definitieve app.
+- De eerste test is of de Android-mapkiezer jouw OneDrive-map als map kan aanbieden en of blijvende maptoegang werkt.
+- OneDrive-ondersteuning via de Android-mapkiezer verschilt per toestel/appversie. Als OneDrive niet als maplocatie verschijnt of de map niet kan worden gekozen, is een andere aanpak nodig.
+- De proef heeft leesrechten nodig; hij wijzigt of verwijdert geen OneDrive-bestanden.
+- GitHub Actions bouwt de APK. Het project zelf bevat geen foto's of persoonlijke documenten.
