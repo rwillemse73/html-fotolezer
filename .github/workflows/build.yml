@@ -1,0 +1,27 @@
+name: Bouw Reisblik Viewer APK
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Haal project op
+        uses: actions/checkout@v4
+      - name: Java installeren
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: APK bouwen
+        uses: gradle/gradle-build-action@v3
+        with:
+          gradle-version: '8.9'
+          arguments: assembleDebug
+      - name: APK bewaren
+        uses: actions/upload-artifact@v4
+        with:
+          name: Reisblik-Viewer-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
